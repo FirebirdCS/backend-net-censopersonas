@@ -1,0 +1,80 @@
+{
+	"info": {
+		"_postman_id": "e8f5773c-8204-4302-be8b-ee4e8a424ad4",
+		"name": "API Censo",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "14506883"
+	},
+	"item": [
+		{
+			"name": "Consultar Personas",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5070/Censo/Persona",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5070",
+					"path": [
+						"Censo",
+						"Persona"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Consultar personas por ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5070/Censo/Persona/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5070",
+					"path": [
+						"Censo",
+						"Persona",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Agregar persona al censo",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\r\n        \"personaId\": 3,\r\n        \"nombre\": \"Romario Cifuentes\",\r\n        \"edad\": 25,\r\n        \"sexo\": \"Masculino\",\r\n        \"localidad\": \"Guatemala\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5070/Censo/Persona",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5070",
+					"path": [
+						"Censo",
+						"Persona"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
